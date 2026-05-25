@@ -1,0 +1,14 @@
+{
+  "name": "projeto-ci-tde",
+  "version": "1.0.0",
+  "description": "Projeto TDE - Pipeline CI com GitHub Actions",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "author": "Tiago Madeira",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
